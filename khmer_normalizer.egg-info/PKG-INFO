@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: khmer-normalizer
+Version: 0.1.0
+Summary: Deterministic Khmer text normalization for TTS
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
